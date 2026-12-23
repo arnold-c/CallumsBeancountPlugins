@@ -146,6 +146,8 @@ You can either enter it as `"per-share"` (the default if left blank), or `"total
 In `per-share` mode, the plugin will calculate the number of shares of the ticker held in the account on the date and multiple it by the per-share distribution amount.
 Alternatively, you can perform these calculations by hand and just enter the total.
 
+For the example below, 100 units at 0.12 CAD per unit would increase total ACB by 12.00 CAD. The equivalent total-mode input is 12.00 CAD. You can cross-check the adjustment with this [phantom-distribution calculator (myCostBase)](https://mycostbase.ca/tools/etf-phantom-distribution-calculator/).
+
 ```beancount
 2024-12-31 custom "acb_adjust"
   "Assets:CA:Primary:Taxable:Broker"
